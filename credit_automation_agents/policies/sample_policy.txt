@@ -1,0 +1,4 @@
+SYW Credit Policy (Sample)
+1. Approve if PD < 0.08 and Fraud < 0.05.
+2. Deny if PD > 0.20 or Delinquency = 1.
+3. Otherwise, route to Manual Review.
